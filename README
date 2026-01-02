@@ -1,0 +1,14 @@
+## Setup
+1. Install Java 11+
+2. Install Maven
+3. Clone repo
+4. Run: mvn test
+
+## Framework
+- Selenium + TestNG
+- POM Design Pattern
+- Data-driven via JSON
+- API validation using RestAssured
+
+## Reports
+HTML report generated in /reports folder
